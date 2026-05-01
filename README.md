@@ -38,6 +38,7 @@ Results-driven Senior SDET / QA Engineer with **7+ years** building automation f
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
+![SHAFT_ENGINE](https://img.shields.io/badge/SHAFT__ENGINE-8.4-blueviolet?style=flat)
 
 ### CI/CD & DevOps
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
@@ -63,6 +64,7 @@ Results-driven Senior SDET / QA Engineer with **7+ years** building automation f
 | [AI API Test Generator](https://github.com/Maiitarek/ai-api-test-generator) | Reads OpenAPI specs and auto-generates pytest test suites using Claude AI or rule-based templates | Python · Claude API · pytest · FastAPI · Allure |
 | [ETL Data Quality Validator](https://github.com/Maiitarek/etl-data-quality-validator) | ETL pipeline with 15 automated data quality checks — null rates, referential integrity, transformation accuracy | Python · pandas · SQLite · pytest |
 | [Selenium + Playwright Hybrid](https://github.com/Maiitarek/selenium-playwright-hybrid) | Dual-runner e2e framework — same Page Objects, same tests, switch runners with one flag | Java · Selenium · Playwright · TestNG · Allure |
+| [MENT App QA Framework](https://github.com/Maiitarek/qa-app-testing) | Real-world mobile automation for a professional networking app — built during remote QA engagement | Java · SHAFT_ENGINE · Appium · TestNG · Allure |
 | [Jawwy.TV Automation](https://github.com/Maiitarek/Jawwy.TV) | Mobile + web test automation for a Vodafone streaming platform | Java · Appium · Selenium · BDD · Cucumber |
 
 ---
